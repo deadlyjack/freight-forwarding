@@ -1,0 +1,23 @@
+{
+  "name": "freight_forwarding",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "extract": "bun run lib/extract.ts",
+    "evaluate": "bun run lib/evaluate.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cli-progress": "^3.11.6"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "openai": "^6.16.0",
+    "zod": "^4.3.5"
+  }
+}
